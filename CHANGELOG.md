@@ -2,6 +2,22 @@
 
 [使用说明](README.md) · [最新发布页](https://github.com/waltertse5175/Widgets/releases/latest)
 
+## [v1.0.1](https://github.com/waltertse5175/Widgets/releases/tag/v1.0.1) · 2026-12-31
+
+- **修复重命名框被挡住**　输入框会显示在卡片上方，原名已选中。Enter 确认，Esc 取消。重名时可直接修改，如果原文件夹在编辑期间被替换，程序会停止这次改名。
+- **区分搜索和新建**　上方放大镜用于搜索，下方「＋ 创建」用于新建。折叠面板和展开管理都保留这两个入口。
+- **修复部分电脑启动无提示**　遇到桌面暂不可用、同名文件占用程序目录或没有写入权限时，显示原因和处理办法。
+
+从 v1.0.0 升级时，在托盘右键选择 **退出小组件**，用新版 EXE 替换原位置的同名文件，然后重新打开。保留桌面上的「小组件」文件夹及其中的 `.config`，无需重新整理文件。
+
+**[下载此版本的 DesktopWidgets.exe](https://github.com/waltertse5175/Widgets/releases/download/v1.0.1/DesktopWidgets.exe)**　·　[反馈问题](https://github.com/waltertse5175/Widgets/issues)
+
+SHA-256
+
+```text
+5639cbd7e8e1fe2bd98c6f8bc7c75b40f5a65843e13b3f4e6907f683067a5f63
+```
+
 ## [v1.0.0](https://github.com/waltertse5175/Widgets/releases/tag/v1.0.0) · 2026-12-31
 
 首个公开正式版，面向 Windows 10 / 11 x64。
