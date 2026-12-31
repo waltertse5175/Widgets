@@ -1,2 +1,2 @@
 # Widgets
-https://t.me/widgets_wita
+telegram群：https://t.me/widgets_wita
